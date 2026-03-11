@@ -37,10 +37,10 @@ Certifique-se de ter o **Python** instalado na sua máquina (durante a instalaç
 ### 2. Configurando o Ambiente Virtual
 O ambiente virtual isola as bibliotecas deste projeto das demais no seu computador. Abra o terminal (CMD ou PowerShell) na pasta do projeto e digite:
 
-# Cria a pasta do ambiente virtual chamada "venv"
+## Cria a pasta do ambiente virtual chamada "venv"
 `python -m venv venv`
 
-# Ativa o ambiente virtual
+## Ativa o ambiente virtual
 `.\venv\Scripts\activate`
 (Você saberá que deu certo se aparecer um (venv) no início da linha do seu terminal).
 
